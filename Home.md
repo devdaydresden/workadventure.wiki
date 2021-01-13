@@ -1,1 +1,1 @@
-Welcome to the workadventure wiki!
+Welcome to the DevDay Dresden 2021 Workadventure wiki!
