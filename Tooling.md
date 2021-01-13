@@ -1,5 +1,7 @@
-Directing
+# Suggested tools (not decided yet)
+
+## Directing
 * Mumble
 
-Moderators / Speakers
+## Moderators / Speakers
 * OBS.ninja
